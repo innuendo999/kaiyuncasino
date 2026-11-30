@@ -22,3 +22,6 @@ nav.crumbs li + li::before { content:"›"; margin-right:6px; }
 .related { border:1px solid var(--line); border-radius:8px; padding:4px 18px; margin-top:32px; }
 ol.sources li { margin-bottom: 6px; }
 footer { color: var(--muted); font-size: .9rem; margin-top: 48px; border-top: 1px solid var(--line); padding-top: 16px; }
+.help-cta { display:block; margin:20px 0; padding:14px 18px; border-radius:8px; background:#0b5cad; color:#fff; text-decoration:none; text-align:center; font-weight:600; font-size:1.08rem; }
+.help-cta:hover, .help-cta:focus { background:#084a8c; }
+.help-cta small { display:block; font-weight:400; font-size:.85rem; opacity:.95; margin-top:2px; }
